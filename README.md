@@ -1,0 +1,1 @@
+This project is a simple list of recipes created using only HTML.
