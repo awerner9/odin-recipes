@@ -1,0 +1,40 @@
+body {
+    background-color: rgb(255, 220, 151);
+    font-family: Helvetica, sans-serif;
+    padding: 0px 400px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+a:hover {
+    color: blue;
+}
+
+ul {
+    list-style-type: none;
+}
+
+ol, ul {
+    text-align: center;
+    padding-left: 0;
+}
+
+h3 {
+    text-align: center;
+}
+
+h1, h2, p {
+    text-align: center;
+}
+
+img {
+    display: block;
+    margin: 0 auto;
+}
+
+li {
+    margin-bottom: 1rem;
+}
